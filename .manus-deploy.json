@@ -1,0 +1,7 @@
+{
+  "name": "kalkulator-blachy",
+  "title": "Kalkulator Obróbek Blacharskich",
+  "description": "Aplikacja do obliczania ilości obróbek blacharskich z minimalizacją odpadu",
+  "domain": "kalkulator-blachy.manus.space",
+  "type": "static"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "kalkulator-obrobek-blacharskich",
+  "version": "1.0.0",
+  "description": "Kalkulator Obróbek Blacharskich - Minimalizacja odpadu i optymalne cięcie arkuszy",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 3000",
+    "dev": "python3 -m http.server 3000"
+  },
+  "keywords": ["kalkulator", "blacha", "obróbki", "odpady"],
+  "author": "Tomasz Szambara",
+  "license": "MIT"
+}
