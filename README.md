@@ -13,24 +13,6 @@ Aplikacja przeglądarkowa do obliczania ilości obróbek blacharskich z minimali
 - 📄 Eksport do PDF
 - 🎨 Wybór kolorów blachy (RAL)
 
-## Jak uruchomić
-
-### Online
-Aplikacja jest dostępna pod adresem:
-https://8888-iv3rvf0a3jazcx2jshdl0-8675ad15.us2.manus.computer/
-
-### Lokalnie
-1. Rozpakuj pliki
-2. Otwórz `index.html` w przeglądarce
-3. Lub uruchom serwer: `python3 -m http.server 3000`
-
-## Technologia
-
-- React 19
-- Tailwind CSS 4
-- PWA (Progressive Web App)
-- Service Worker (offline support)
-
 ## Autor
 
 Tomasz Szambara - DachEkspert
